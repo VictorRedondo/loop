@@ -4,9 +4,10 @@
 
 - App Store: https://apps.apple.com/app/loop-cinta-de-correr/id6827310005
 - Platforms: iPhone (iOS 26 or later) and Apple Watch (watchOS 10 or later)
-- Languages: Spanish, English, French, Italian, Portuguese
+- Languages: Spanish, English, French, Italian, Portuguese, German, Dutch, Japanese, Korean and Traditional Chinese (website in the first five)
 - Price: free download with a 7-day free trial, then a single in-app purchase to unlock it forever (€2.99 launch price, then €5.99; local prices vary by country). No subscription, no ads, no account.
-- Works with: Bluetooth treadmills and walking pads that use FTMS (Fitness Machine Service) or RSC. Certified: Mobvoi Home Treadmill SE. Not supported yet: most Kingsmith WalkingPads (proprietary protocol), NordicTrack/ProForm (iFit only), Echelon.
+- Works with: Bluetooth treadmills and walking pads that use FTMS (Fitness Machine Service) or RSC. Also Kingsmith WalkingPad A1 Pro and P1 (since version 1.2). Certified: Mobvoi Home Treadmill SE and Zipro Forma 12. Treadmills without Bluetooth: steps counted with the iPhone in your pocket. Not supported: NordicTrack/ProForm (iFit only), Echelon.
+- New in version 1.2 (1 December 2026): workouts with goals (distance, time, steps, kcal, rings), zone pilot (Loop adjusts speed or incline to keep your heart rate in a zone), iPhone-only workouts without an Apple Watch, a card for each treadmill with compatibility and diagnostics, five new languages.
 
 ## Pages
 - [Home](https://vredondo.com/loop/en/): what Loop does
@@ -49,7 +50,7 @@ Yes. The iPhone app has a no-watch mode that connects directly to the treadmill 
 An iPhone with iOS 26 or later and, to use it on your wrist, an Apple Watch with watchOS 10 or later. Plus a treadmill or walking pad with FTMS or RSC Bluetooth.
 
 ### Does Loop work with Kingsmith WalkingPad, NordicTrack or Echelon?
-Not yet. Most Kingsmith WalkingPads use their own protocol instead of FTMS, NordicTrack and ProForm reserve their Bluetooth for iFit, and Echelon only connects to its own app. If you have another treadmill that isn't on the list, write to us from the website or the app and we'll try to add it.
+Kingsmith WalkingPad, yes: since version 1.2 Loop speaks their own protocol, and the A1 Pro and P1 already work (the R3 connects too). NordicTrack and Echelon, no: NordicTrack and ProForm reserve their Bluetooth for iFit, and Echelon only connects to its own app. If you have another treadmill that isn't on the list, write to us from the website or the app and we'll try to add it.
 
 ### How is Loop different from using the Apple Watch Workout app on a treadmill?
 The Workout app estimates treadmill distance with the watch's sensors. Loop uses the distance, speed and steps measured by the treadmill, lets you control the speed from the watch and works even when your wrist is still. The workout ends up in Fitness and Health just like an Apple one.
@@ -58,4 +59,4 @@ The Workout app estimates treadmill distance with the watch's sensors. Loop uses
 No. Loop has no accounts, ads or tracking. Workouts are stored only in Apple Health, on your devices.
 
 ### What languages is Loop available in?
-Spanish, English, French, Italian and Portuguese, with kilometres or miles depending on your iPhone settings.
+Spanish, English, French, Italian, Portuguese, German, Dutch, Japanese, Korean and Traditional Chinese, with kilometres or miles depending on your iPhone settings.

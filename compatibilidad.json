@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-12-01",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -72,6 +72,14 @@
    "model": "SpaceWalk E1L · SP1 Lite",
    "status": "ftms",
    "ble": []
+  },
+  {
+   "brand": "Kingsmith",
+   "model": "R3",
+   "status": "compat",
+   "ble": [
+    "ks-ap-rq3"
+   ]
   },
   {
    "brand": "KALWOL",
