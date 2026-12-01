@@ -13,6 +13,7 @@
 - [Home](https://vredondo.com/loop/en/): what Loop does
 - [FAQ](https://vredondo.com/loop/en/faq/): treadmill distance, walking pad steps, compatibility, price
 - [Compatible treadmills](https://vredondo.com/loop/en/compatibilidad/): brands and models with supported features
+- [What's new](https://vredondo.com/loop/en/novedades/): release notes for every version of Loop
 - [Privacy policy](https://vredondo.com/loop/en/privacidad/)
 - [Contact](https://vredondo.com/loop/en/contacto/)
 - Other languages: [Español](https://vredondo.com/loop/) · [Français](https://vredondo.com/loop/fr/) · [Italiano](https://vredondo.com/loop/it/) · [Português](https://vredondo.com/loop/pt/)
