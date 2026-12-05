@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-05",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -90,6 +90,12 @@
    ]
   },
   {
+   "brand": "Acezoe",
+   "model": "P11",
+   "status": "ftms",
+   "ble": []
+  },
+  {
    "brand": "LifeSmart",
    "model": "H1 Hybrid",
    "status": "ftms",
@@ -116,7 +122,7 @@
   {
    "brand": "Spirit",
    "model": "XT385",
-   "status": "compat",
+   "status": "ftms",
    "ble": [
     "xt385"
    ]
@@ -130,14 +136,26 @@
   {
    "brand": "Technogym",
    "model": "MyRun",
-   "status": "compat",
+   "status": "ftms",
    "ble": [
     "myrun"
    ]
   },
   {
+   "brand": "Vision Fitness",
+   "model": "T600x",
+   "status": "ftms",
+   "ble": []
+  },
+  {
    "brand": "Kingsmith",
    "model": "WalkingPad A1 Pro",
+   "status": "compat",
+   "ble": []
+  },
+  {
+   "brand": "Kingsmith",
+   "model": "WalkingPad A1 Plus",
    "status": "compat",
    "ble": []
   },
@@ -149,8 +167,20 @@
   },
   {
    "brand": "Merach",
+   "model": "T12 Pro (T12B4)",
+   "status": "ftms",
+   "ble": []
+  },
+  {
+   "brand": "Merach",
    "model": "T14",
    "status": "theory",
+   "ble": []
+  },
+  {
+   "brand": "LSG Fitness",
+   "model": "STEPS 420 mm",
+   "status": "compat",
    "ble": []
   },
   {
