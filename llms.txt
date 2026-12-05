@@ -5,7 +5,7 @@
 - App Store: https://apps.apple.com/app/loop-cinta-de-correr/id6827310005
 - Platforms: iPhone (iOS 26 or later) and Apple Watch (watchOS 10 or later)
 - Languages: Spanish, English, French, Italian, Portuguese, German, Dutch, Japanese, Korean and Traditional Chinese (website in the first five)
-- Price: free download with a 7-day free trial, then a single in-app purchase to unlock it forever (€2.99 launch price, then €5.99; local prices vary by country). No subscription, no ads, no account.
+- Price: free download with a 7-day free trial, then a single in-app purchase to unlock it forever (€5.99; local prices vary by country). No subscription, no ads, no account.
 - Works with: Bluetooth treadmills and walking pads that use FTMS (Fitness Machine Service) or RSC. Also Kingsmith WalkingPad A1 Pro and P1 (since version 1.2). Certified: Mobvoi Home Treadmill SE and Zipro Forma 12. Treadmills without Bluetooth: steps counted with the iPhone in your pocket. Not supported: NordicTrack/ProForm (iFit only), Echelon.
 - New in version 1.2 (1 December 2026): workouts with goals (distance, time, steps, kcal, rings), zone pilot (Loop adjusts speed or incline to keep your heart rate in a zone), iPhone-only workouts without an Apple Watch, a card for each treadmill with compatibility and diagnostics, five new languages.
 
@@ -33,7 +33,7 @@ With Loop: turn on the treadmill, close the manufacturer's app on your phone (mo
 Loop works with Bluetooth treadmills and walking pads that use the FTMS (Fitness Machine Service) or RSC standard. A simple hint: if your treadmill works with Zwift or Kinomap, it will almost certainly work with Loop. The Mobvoi Home Treadmill SE is certified and brands like UREVO, KALWOL and Schwinn have confirmed FTMS; the full list is on the compatible treadmills page.
 
 ### How much does Loop cost? Is it a subscription?
-Loop is not a subscription. It's a free download with a 7-day trial of every feature, and then you unlock it forever with a single payment: €2.99 at launch and €5.99 afterwards (local prices vary by country). No monthly fees, no ads and no accounts.
+Loop is not a subscription. It's a free download with a 7-day trial of every feature, and then you unlock it forever with a single payment of €5.99 (local prices vary by country). No monthly fees, no ads and no accounts.
 
 ### Do Loop workouts count towards my Apple Fitness rings?
 Yes. Loop saves each session as an indoor walk or indoor run workout in Apple Health, with the treadmill's distance and Apple Watch heart rate and calories. So it counts towards your Move and Exercise rings just like a Workout app session.
