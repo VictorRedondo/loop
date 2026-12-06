@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -9,6 +9,14 @@
    "ble": [
     "mobvoi tm se",
     "mobvoi home treadmill se"
+   ]
+  },
+  {
+   "brand": "Mobvoi",
+   "model": "TM Edge",
+   "status": "compat",
+   "ble": [
+    "mobvoi tm edge"
    ]
   },
   {
@@ -79,6 +87,14 @@
    "status": "compat",
    "ble": [
     "ks-ap-rq3"
+   ]
+  },
+  {
+   "brand": "Kingsmith",
+   "model": "KS-AP-CA6S",
+   "status": "ftms",
+   "ble": [
+    "ks-ap-ca6s"
    ]
   },
   {
@@ -167,9 +183,11 @@
   },
   {
    "brand": "Merach",
-   "model": "T12 Pro (T12B4)",
+   "model": "T12 Pro (T12B4 · MRK-T12)",
    "status": "ftms",
-   "ble": []
+   "ble": [
+    "mrk-t12"
+   ]
   },
   {
    "brand": "Merach",
