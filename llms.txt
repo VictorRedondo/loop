@@ -8,6 +8,7 @@
 - Price: free download with a 7-day free trial, then a single in-app purchase to unlock it forever (€5.99; local prices vary by country). No subscription, no ads, no account.
 - Works with: Bluetooth treadmills and walking pads that use FTMS (Fitness Machine Service) or RSC. Also Kingsmith WalkingPad A1 Pro and P1 (since version 1.2). Certified: Mobvoi Home Treadmill SE and Zipro Forma 12. Treadmills without Bluetooth: steps counted with the iPhone in your pocket. Not supported: NordicTrack/ProForm (iFit only), Echelon.
 - New in version 1.2 (1 December 2026): workouts with goals (distance, time, steps, kcal, rings), zone pilot (Loop adjusts speed or incline to keep your heart rate in a zone), iPhone-only workouts without an Apple Watch, a card for each treadmill with compatibility and diagnostics, five new languages.
+- Version 1.2.1 (9 December 2026): smarter zone pilot, more reliable pauses, one-tap Pause and End (hold-to-confirm optional in Settings), goal countdown, a list of your treadmills, calories without a watch.
 
 ## Pages
 - [Home](https://vredondo.com/loop/en/): what Loop does
