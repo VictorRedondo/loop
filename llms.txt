@@ -62,3 +62,54 @@ No. Loop has no accounts, ads or tracking. Workouts are stored only in Apple Hea
 
 ### What languages is Loop available in?
 Spanish, English, French, Italian, Portuguese, German, Dutch, Japanese, Korean and Traditional Chinese, with kilometres or miles depending on your iPhone settings.
+
+### Which treadmills are compatible with Apple Watch?
+Out of the box, Apple Watch only connects to gym machines with GymKit. With Loop it connects to Bluetooth treadmills and walking pads that use the FTMS or RSC standard. A simple hint: if it works with Zwift or Kinomap, it usually works with Loop. Look for it in the table on this page and, if it isn't there, try it yourself: Loop is a free download and the 7-day trial with every feature starts when you connect your treadmill.
+
+### Which walking pad works with Apple Watch?
+With Loop you can use FTMS Bluetooth walking pads such as the UREVO CyberPad, Cybergoing T10 or Sportstech sPad500, plus the Kingsmith WalkingPad A1 Pro and P1, which use their own protocol. Loop saves the distance and steps measured by the walking pad to Health, so they count even with your hands on the keyboard. The table on this page shows what works on each model.
+
+### What do “Certified”, “Works with Loop” and “FTMS confirmed” mean?
+Certified: thoroughly tested with Loop on a real treadmill (reading data, speed control and saving to Health). Works with Loop: tested by users on their own treadmill, and it works. FTMS confirmed: known to use the standard and connect, but not yet fully tested or with some limitation, explained in its note. In theory: the manufacturer advertises Zwift or Kinomap support. Features with a dashed border are still to be confirmed.
+
+### Why can't I change my treadmill's speed from Apple Watch?
+Some treadmills send their data over Bluetooth but don't accept commands (they're “read-only”), or only accept some. In that case Loop still saves the treadmill's distance, time and steps to Health, and you change the speed on the console. You'll see it in each treadmill's note in the table.
+
+### Why won't my treadmill connect to Apple Watch?
+It's almost always because another app is using it: almost every treadmill accepts only one Bluetooth connection at a time. Close the manufacturer's app and others like Zwift or Kinomap; if the treadmill shows as “Connected” in the iPhone's Settings → Bluetooth, disconnect it; then restart the console and look for it again in Loop. It's normal for many treadmills not to appear in the iPhone's Bluetooth list: Loop finds them on its own.
+
+### Can I use Apple Watch on a gym treadmill without GymKit?
+Yes, with Loop. If the treadmill has FTMS Bluetooth, Loop connects to it and, if it sees the treadmill is already running or has a session open, asks whether it's yours before sending it any command. If it has no Bluetooth, use the treadmill-without-Bluetooth mode: Loop counts your steps with Apple Watch and the iPhone in your pocket.
+
+### My treadmill isn't on the list. How can I help make it work?
+Write to us from the “Does your treadmill work?” form with the exact brand and model and tell us how it behaves with Loop. With that information, and sometimes a diagnostics report sent from the app, we try to make it work and add it to the table.
+
+### Why don't my treadmill steps or distance show up in Apple Health?
+It's almost always a Health permission. On the iPhone go to Health → Sharing → Apps → Loop and turn on Workouts, Distance, Steps, Active Energy and Heart Rate.
+
+### How do I correct the distance of a treadmill workout?
+Open the workout summary on Apple Watch or iPhone and tap “Correct distance”. Enter what the console showed and Loop rewrites the workout in Health with that distance, keeping your heart rate and effort.
+
+### Why don't my treadmill workouts sync to Strava?
+Strava only imports workouts from Health automatically when they were recorded with Apple's Workout app, not with other apps. It isn't a Loop bug: the workout is saved in Health and Fitness and counts towards your rings.
+
+### How do I restore my Loop purchase on a new iPhone?
+No. The purchase is tied to your Apple ID: on the “Unlock Loop” screen, tap “Restore purchase”. If you were given a code, that same screen has “Redeem a code”.
+
+### How do I switch Loop from kilometres to miles?
+Yes. By default Loop uses your iPhone's units, and in Settings you can choose kilometres or miles.
+
+### How do I send a diagnostics report for my treadmill?
+On Apple Watch: treadmill icon → Diagnostics → Send to iPhone. Without a watch: on the iPhone, Settings → Help → Diagnostics. Send it right after the problem happens. If the treadmill was connected to the watch, use the watch's report: the treadmill only accepts one connection at a time, so the iPhone's would be empty. The report doesn't include your name, location or Health data.
+
+### Does Loop share my health data or workouts?
+No. Loop has no accounts or ads, and your workouts are stored only in Apple Health, on your devices. Only if you turn on “Help improve compatibility” (off by default) does it send a technical report on how your treadmill communicates over Bluetooth, without your name, location or Health data.
+
+### Does this website use cookies?
+No. It counts visits with Cloudflare Web Analytics, without cookies and without identifying you, and only stores in your browser the appearance you choose (automatic, light or dark).
+
+### Are Loop updates free?
+No. Updates are free to download from the App Store and your purchase stays valid. Loop has no subscription.
+
+### What's new in the latest version of Loop?
+When you open Loop on the iPhone after updating, a screen shows what's new in that version. This page lists every version, newest first, with its changes.
