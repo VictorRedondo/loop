@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -246,6 +246,24 @@
    "brand": "Domyos",
    "model": "RUN100E · Challenge Run",
    "status": "theory",
+   "ble": []
+  },
+  {
+   "brand": "Sportstech",
+   "model": "s1000",
+   "status": "compat",
+   "ble": []
+  },
+  {
+   "brand": "Sportstech",
+   "model": "sPad500",
+   "status": "compat",
+   "ble": []
+  },
+  {
+   "brand": "GARVEE",
+   "model": "A31F13",
+   "status": "compat",
    "ble": []
   }
  ],
