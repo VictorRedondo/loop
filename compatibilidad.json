@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -263,6 +263,12 @@
   {
    "brand": "GARVEE",
    "model": "A31F13",
+   "status": "compat",
+   "ble": []
+  },
+  {
+   "brand": "Wellfit",
+   "model": "TM037 Pro (WFTM037PRO)",
    "status": "compat",
    "ble": []
   }
