@@ -208,6 +208,40 @@ footer small{display:block;max-width:60ch;margin-top:6px}
 @media (max-width:980px){.perks.six{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:760px){.news{padding-block:56px 28px}}
 @media (max-width:760px){.perks,.perks.six{grid-template-columns:1fr}.price{padding-block:56px}.faq h2{text-align:center}.hero .offer{margin-inline:auto}}
+
+.reviews{padding-block:64px;border-top:1px solid var(--line)}
+.rv-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end;margin-bottom:32px}
+.rv-head h2{font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.025em;font-weight:900;margin:0;text-wrap:balance}
+.rv-head h2::before{content:"";display:block;width:44px;height:8px;border-radius:4px;background:var(--yellow);margin-bottom:22px}
+.rv-score{display:flex;align-items:center;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px 22px}
+.rv-avg{font-size:52px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.rv-score small{display:block;color:var(--muted);font-size:14px;font-weight:700;margin-top:4px}
+.rv-stars{color:var(--yellow);font-size:16px;letter-spacing:2px;line-height:1}
+.rv-stars .off{color:var(--line)}
+.rv-stars.big{position:relative;display:inline-block;font-size:20px;color:var(--line)}
+.rv-fill{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:var(--yellow);width:0}
+.rv-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;padding:2px;margin:0 -2px}
+.rv-track::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+@media(max-width:900px){.rv-card{flex-basis:calc((100% - 16px)/2)}}
+@media(max-width:600px){.rv-card{flex-basis:86%}.rv-head{grid-template-columns:minmax(0,1fr)}.rv-avg{font-size:44px}}
+.rv-card h3{margin:0;font-size:18px;line-height:1.25;font-weight:800}
+.rv-card p{margin:0;font-size:16px;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.rv-card.open p{display:block}
+.rv-tr{display:flex;gap:6px 12px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted);font-weight:700}
+.rv-link{font:inherit;font-size:13px;font-weight:800;color:var(--accent);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.rv-more{align-self:flex-start;margin-top:-4px}
+.rv-meta{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--muted);font-weight:700}
+.rv-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
+.rv-dots{display:flex;gap:4px}
+.rv-dots button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.rv-dots button::before{content:"";width:8px;height:8px;border-radius:4px;background:var(--line);transition:width .25s,background .25s}
+.rv-dots button[aria-current="true"]::before{width:22px;background:var(--fg)}
+.rv-arr{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font:inherit;font-size:18px;font-weight:800;cursor:pointer;line-height:1}
+.rv-arr:hover{border-color:var(--muted)}
+.rv-cta{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:26px;text-align:center}
+.rv-cta small{color:var(--muted);font-size:14px;max-width:60ch}
+@media(prefers-reduced-motion:reduce){.rv-track{scroll-behavior:auto}.rv-dots button::before{transition:none}}
 </style>
 </head>
 <body>
@@ -280,6 +314,18 @@ footer small{display:block;max-width:60ch;margin-top:6px}
       <h2>Caminhada ou corrida? O Loop sabe</h2>
       <p>No fim, o Loop olha para a sua velocidade e cadência e guarda o treino como caminhada ou corrida. Se não acertar, muda-o com um toque no resumo e fica corrigido também na Saúde.</p>
     </div>
+  </section>
+  <section class="reviews" id="resenas" aria-labelledby="rv-h" data-t="{&quot;count&quot;: &quot;{n} classificações na App Store&quot;, &quot;of&quot;: &quot;de 5&quot;, &quot;tr&quot;: &quot;Traduzida automaticamente&quot;, &quot;orig&quot;: &quot;Ver original&quot;, &quot;back&quot;: &quot;Ver tradução&quot;, &quot;more&quot;: &quot;Ler mais&quot;}" hidden>
+    <div class="rv-head">
+      <h2 id="rv-h">O que dizem os que já caminham com Loop</h2>
+      <div class="rv-score"><span class="rv-avg"></span><div><span class="rv-stars big" aria-hidden="true"><span class="rv-fill">★★★★★</span>★★★★★</span><small class="rv-count"></small></div></div>
+    </div>
+    <div class="rv-slider">
+      <div class="rv-track" tabindex="0"></div>
+      <div class="rv-nav"><button class="rv-arr rv-prev" type="button" aria-label="Anterior">‹</button><div class="rv-dots"></div><button class="rv-arr rv-next" type="button" aria-label="Seguinte">›</button></div>
+    </div>
+    <div class="rv-cta"><a class="btn" href="https://apps.apple.com/pt/app/id6827310005#productRatings">Ver todas as classificações<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <small>Mostramos uma seleção de avaliações de 4 e 5 estrelas. A média inclui todas as classificações de todos os países.</small></div>
   </section>
   <section class="price" id="precio" aria-labelledby="pr-h">
     <p class="eyebrow">Preço</p>
@@ -548,6 +594,69 @@ footer small{display:block;max-width:60ch;margin-top:6px}
     requestAnimationFrame(render);
   }
   requestAnimationFrame(render);
+})();
+</script>
+<script>// Reseñas de la App Store: lee el resumen que prepara el worker «loop-resenas» y monta el carrusel.
+// Si no hay datos o falla, la sección se queda oculta.
+(function(){
+  var S=document.getElementById('resenas'); if(!S||!window.fetch) return;
+  var T=JSON.parse(S.getAttribute('data-t')), L=document.documentElement.lang||'es';
+  var API='https://loop-resenas.mixcoredesign.workers.dev/';
+  var track=S.querySelector('.rv-track'), dots=S.querySelector('.rv-dots');
+  function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  var region=null,fmt=null;
+  try{region=new Intl.DisplayNames([L],{type:'region'})}catch(e){}
+  try{fmt=new Intl.DateTimeFormat(L,{day:'numeric',month:'short',year:'numeric'})}catch(e){}
+  function country(cc){try{return region?region.of(cc.toUpperCase()):cc.toUpperCase()}catch(e){return cc.toUpperCase()}}
+  function date(d){try{return fmt?fmt.format(new Date(d+'T12:00:00')):d}catch(e){return d}}
+  function stars(n){var s=el('div','rv-stars');s.setAttribute('aria-label',n+'/5');for(var i=1;i<=5;i++){var x=el('span',i<=n?'':'off','★');x.setAttribute('aria-hidden','true');s.appendChild(x)}return s}
+  function card(r){
+    var c=el('article','rv-card'), same=r.lang===L, tr=(r.tr&&r.tr[L])||r.orig, orig=false;
+    c.appendChild(stars(r.stars));
+    var h=el('h3'), p=el('p');
+    function fill(){var x=orig||same?r.orig:tr;h.textContent=x.t;p.textContent=x.b;var lg=orig||same?r.lang:L;h.lang=p.lang=lg;
+      c.classList.remove('open');more.hidden=!(p.scrollHeight>p.clientHeight+2)}
+    var more=el('button','rv-link rv-more',T.more); more.type='button';
+    more.addEventListener('click',function(){c.classList.add('open');more.hidden=true});
+    c.appendChild(h);c.appendChild(p);c.appendChild(more);
+    if(!same){var n=el('div','rv-tr'),lab=el('span',null,T.tr),b=el('button','rv-link',T.orig);b.type='button';
+      b.addEventListener('click',function(){orig=!orig;lab.textContent=orig?'':T.tr;b.textContent=orig?T.back:T.orig;fill()});
+      n.appendChild(lab);n.appendChild(b);c.appendChild(n)}
+    var m=el('div','rv-meta');m.appendChild(el('span',null,r.user+(r.cc?' · '+country(r.cc):'')));m.appendChild(el('span',null,date(r.date)));c.appendChild(m);
+    c._fill=fill;return c;
+  }
+  fetch(API).then(function(r){return r.json()}).then(function(d){
+    if(!d||!d.reviews||!d.reviews.length||!d.count) return;
+    var avg=d.avg.toLocaleString(L,{minimumFractionDigits:1,maximumFractionDigits:1});
+    S.querySelector('.rv-avg').textContent=avg;
+    S.querySelector('.rv-score').setAttribute('aria-label',avg+' '+T.of);
+    S.querySelector('.rv-fill').style.width=(d.avg/5*100)+'%';
+    S.querySelector('.rv-count').textContent=T.count.replace('{n}',d.count.toLocaleString(L));
+    var list=d.reviews.slice().sort(function(a,b){return a.date<b.date?1:-1});
+    var cards=list.map(card); cards.forEach(function(c){track.appendChild(c)});
+    S.hidden=false; cards.forEach(function(c){c._fill()});
+    slider(cards);
+  }).catch(function(){});
+  function slider(cards){
+    var cur=0,timer=null,hover=false,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function per(){var c=cards[0];return c?Math.max(1,Math.round(track.clientWidth/(c.offsetWidth+16))):1}
+    function pages(){return Math.max(1,cards.length-per()+1)}
+    function mark(){var n=pages();if(dots.children.length!==n){dots.innerHTML='';for(var i=0;i<n;i++){var b=el('button');b.type='button';b.setAttribute('aria-label',(i+1)+' / '+n);b.dataset.d=i;dots.appendChild(b)}}
+      S.querySelector('.rv-nav').hidden=n<2;
+      for(var j=0;j<dots.children.length;j++)dots.children[j].setAttribute('aria-current',j===cur)}
+    function go(i,user){var n=pages();cur=(i+n)%n;track.scrollTo({left:cards[cur].offsetLeft-track.offsetLeft});mark();if(user)stop()}
+    function stop(){clearInterval(timer);timer=null}
+    function play(){if(still)return;stop();timer=setInterval(function(){if(!hover&&!document.hidden&&pages()>1)go(cur+1)},6000)}
+    dots.addEventListener('click',function(e){var b=e.target.closest('button[data-d]');if(b)go(+b.dataset.d,1)});
+    S.querySelector('.rv-prev').addEventListener('click',function(){go(cur-1,1)});
+    S.querySelector('.rv-next').addEventListener('click',function(){go(cur+1,1)});
+    track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(cur+1,1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1,1)}});
+    var st;track.addEventListener('scroll',function(){clearTimeout(st);st=setTimeout(function(){var x=track.scrollLeft,b=0,dd=1e9;cards.forEach(function(c,i){var k=Math.abs(c.offsetLeft-track.offsetLeft-x);if(k<dd){dd=k;b=i}});cur=Math.min(b,pages()-1);mark()},120)});
+    var box=track.parentElement;['mouseenter','focusin'].forEach(function(ev){box.addEventListener(ev,function(){hover=true})});['mouseleave','focusout'].forEach(function(ev){box.addEventListener(ev,function(){hover=false})});
+    track.addEventListener('touchstart',stop,{passive:true});
+    if(window.ResizeObserver)new ResizeObserver(function(){cur=Math.min(cur,pages()-1);mark()}).observe(track);
+    mark();play();
+  }
 })();
 </script>
 <script>
