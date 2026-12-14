@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -222,7 +222,7 @@
   {
    "brand": "Zipro",
    "model": "Forma 12",
-   "status": "cert",
+   "status": "compat",
    "ble": [
     "forma 12",
     "forma12"
