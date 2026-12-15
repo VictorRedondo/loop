@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "page": "https://vredondo.com/loop/compatibilidad/",
  "rows": [
   {
@@ -270,6 +270,12 @@
    "brand": "Wellfit",
    "model": "TM037 Pro (WFTM037PRO)",
    "status": "compat",
+   "ble": []
+  },
+  {
+   "brand": "Peloton",
+   "model": "Tread · Tread+",
+   "status": "theory",
    "ble": []
   }
  ],
